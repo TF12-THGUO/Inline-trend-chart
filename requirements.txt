@@ -1,0 +1,5 @@
+streamlit
+trino
+pandas
+numpy
+plotly
